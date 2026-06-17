@@ -1,0 +1,71 @@
+# Built-in official/configured entry URLs for Shanghai district teacher recruitment checks.
+# Treat every URL in this file as an official/configured authoritative entry link,
+# regardless of whether the domain is a government, education, recruitment, or repost/search domain.
+# Use these as the only search surface unless the user explicitly overrides them.
+# Multiple URLs for the same district must all be inspected.
+
+浦东新区:
+  entry_urls:
+    - https://www.pudong.gov.cn/019020002/index.html
+    - https://www.pudong.gov.cn/019020002/index_2.html
+
+黄浦区:
+  entry_urls:
+    - https://www.shhuangpu.gov.cn/zw/009002/009002004/009002004004/009002004004007/listIndex2.html
+
+徐汇区:
+  entry_urls:
+    - https://www.xuhui.gov.cn/zfjg_qzfbm_jyj_gsgg/index.html
+
+长宁区:
+  entry_urls:
+    - https://jszp.chneic.sh.cn/web/job/proclamation
+    - https://jszp.chneic.sh.cn/web/job/job-list?Stage=3
+
+静安区:
+  entry_urls:
+    - https://www.jingan.gov.cn/sy/004009/004009010/004009010008/004009010008008/ssAnnounceFatherNew.html
+
+普陀区:
+  entry_urls:
+    - https://www.shpt.gov.cn/zhengwu/jszp-jyjjsgl/index.html
+
+虹口区:
+  entry_urls:
+    - https://www.shhk.gov.cn/hkjy/zfxx/001013/001013002/moreinfo.html
+
+杨浦区:
+  entry_urls:
+    - https://www.shyp.gov.cn/shypq/rcdw-jszp/index.html
+
+闵行区:
+  entry_urls:
+    - https://zwgk.shmh.gov.cn/mh-xxgk-cms/website/mh_xxgk/xxgk_jyj_ywxx_11/List/list_0.htm
+
+宝山区:
+  entry_urls:
+    - https://www.shbsq.gov.cn/shbs/bssearch/#search/query=%E5%B8%88%E8%B5%84%E6%8B%9B%E8%81%98
+
+嘉定区:
+  entry_urls:
+    - https://www.jiading.gov.cn/jiaoyu/s?wd=%E6%8B%9B%E8%81%98%E6%95%99%E5%B8%88&tt=4&bt=&et=&kp=0&st=2&iiid=0&siid=0&csid=0&sid=74&vc=
+
+金山区:
+  entry_urls:
+    - https://www.offcn.com/jiaoshi/zhaopin/2234/jinshan/
+
+松江区:
+  entry_urls:
+    - https://www.songjiang.gov.cn/Template/dynamic/currency/infoOpenList.html?categorynum=003004001002
+
+青浦区:
+  entry_urls:
+    - https://www.shqp.gov.cn/edu/eduzwgk/gg/index.html
+
+奉贤区:
+  entry_urls:
+    - https://www.offcn.com/jiaoshi/zhaopin/2234/fengxian/
+
+崇明区:
+  entry_urls:
+    - https://shcm.gov.cn/zcsearch/mhsearch.html#search/query=%E6%8B%9B%E8%81%98%20%E6%95%99%E5%B8%88|site=all

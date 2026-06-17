@@ -1,0 +1,11 @@
+# District-specific search compatibility overrides.
+# Keep this file narrow: do not add year fallbacks globally.
+# `title_year_aliases` only expands candidate-title matching for the configured district.
+# It does not confirm recruitment year; final inclusion still requires announcement text,
+# attachments, job tables, schedules, or recruitment plan wording to support the target year.
+
+徐汇区:
+  title_year_aliases:
+    "2026":
+      - "2025"
+  reason: "徐汇区 2026 招聘公告标题可能写作 2025 年招聘公告；仅用于打开候选公告，不能直接确认招聘年度。"

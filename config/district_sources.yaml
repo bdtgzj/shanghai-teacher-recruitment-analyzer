@@ -1,0 +1,73 @@
+# Source metadata for configured entry URLs.
+# Do not use this file for fallback discovery or search expansion.
+# The only default discovery surface is config/district_entry_urls.yaml.
+# All URLs listed in config/district_entry_urls.yaml are official/configured authoritative entry links.
+
+global:
+  source_priority:
+    - official_announcement_page
+    - official_recruitment_system
+    - official_list_or_column_page
+    - official_search_results_page
+    - official_attachment
+    - configured_repost_or_search_entry
+  attachment_extensions:
+    - xlsx
+    - xls
+    - csv
+    - pdf
+    - doc
+    - docx
+    - zip
+    - rar
+  attachment_keywords:
+    - 附件
+    - 岗位
+    - 岗位表
+    - 简章
+    - 需求
+    - 咨询电话
+    - 联系方式
+    - 时间安排
+    - 报名方式
+
+district_domains:
+  浦东新区:
+    - pudong.gov.cn
+    - pdhr.com
+    - zhaopin.pdhr.com
+  黄浦区:
+    - shhuangpu.gov.cn
+  徐汇区:
+    - xuhui.gov.cn
+  长宁区:
+    - chneic.sh.cn
+    - jszp.chneic.sh.cn
+  静安区:
+    - jingan.gov.cn
+  普陀区:
+    - shpt.gov.cn
+  虹口区:
+    - shhk.gov.cn
+  杨浦区:
+    - shyp.gov.cn
+  闵行区:
+    - shmh.gov.cn
+    - zwgk.shmh.gov.cn
+  宝山区:
+    - shbsq.gov.cn
+  嘉定区:
+    - jiading.gov.cn
+  金山区:
+    - jinshan.gov.cn
+    - offcn.com
+  松江区:
+    - songjiang.gov.cn
+  青浦区:
+    - shqp.gov.cn
+  奉贤区:
+    - fengxian.gov.cn
+    - zhaopin.shfxjy.cn
+    - offcn.com
+  崇明区:
+    - shcm.gov.cn
